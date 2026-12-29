@@ -1,7 +1,5 @@
 MinUILight is a DSi frontend for TWiLight Menu++ using my favorite retro handheld launcher, MinUI, as inspiration.
 
-A few days ago, someone posted a Claude generated launcher called OpenDSi. Which is kind of novel, but trying to take on TWiLight Menu++ is foolishness.
-
 Why would you use this?
 
 MinUILight boots near instantly using Unlaunch. It looks clean and has zero config.
