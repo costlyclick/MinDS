@@ -10,6 +10,6 @@ Try it out by booting it from TM++. If it tickles your fancy, hold A+B at boot a
 
 Press Start to re-launch the last launched item.
 
-There is only one "setting." Press Start+Select to have it startup with the last opened item like TM++. Start+Select again will revert the behavior.
+Press Select to have it startup with the last opened item like TM++. Pressing Select again will revert the behavior.
 
 <img width="591" height="609" alt="image" src="https://github.com/user-attachments/assets/5e7da5e7-403f-4681-be14-f9afb909e5ac" />
