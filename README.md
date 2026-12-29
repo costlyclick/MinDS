@@ -6,7 +6,7 @@ MinUILight boots near instantly using Unlaunch. It looks clean and has zero conf
 
 TM++ is required and used as the base. nds-bootstrap launches DS and DSiware. GBARunner2 launches GBA games. Emulators boot with their TM++ config.
 
-Try it out by booting it from TM++. If it tickles your fancy, hold A+B at boot and try it as your "no button" Unlaunch launcher. If you hate it, hold A+B and revert it.
+Try it out by booting it from TM++. If it tickles your fancy, copy it to the root of your card. Then hold A+B at boot and try it as your "no button" Unlaunch launcher. If you hate it, hold A+B and revert it.
 
 Press Start to re-launch the last launched item.
 
