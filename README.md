@@ -10,6 +10,4 @@ Try it out by booting it from TM++. If it tickles your fancy, copy it to the roo
 
 Press Start to re-launch the last launched item.
 
-Press L+R to have it startup with the last opened item like TM++. Pressing L+R again will revert the behavior.
-
 <img width="591" height="609" alt="image" src="https://github.com/user-attachments/assets/5e7da5e7-403f-4681-be14-f9afb909e5ac" />
