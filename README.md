@@ -2,7 +2,7 @@ MinUILight is a DSi frontend for TWiLight Menu++ using my favorite retro handhel
 
 Why would you use this?
 
-MinUILight boots near instantly using Unlaunch. It looks clean and has zero config.
+MinUILight boots near instantly using Unlaunch. It looks clean and needs zero config.
 
 TM++ is required and used as the base. nds-bootstrap launches DS and DSiware. GBARunner launches GBA games. Emulators boot with their TM++ config.
 
