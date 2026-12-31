@@ -1,4 +1,4 @@
-MinDS is a DSi frontend for TWiLight Menu++ using my favorite retro handheld launcher as inspiration.
+MinDS is a DSi frontend for TWiLight Menu++ inspired by my favorite retro handheld launcher.
 
 Why would you use this?
 
