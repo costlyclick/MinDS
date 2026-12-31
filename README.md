@@ -10,4 +10,6 @@ Try it out by booting it from TM++. If it tickles your fancy, copy it to the roo
 
 Press Start to re-launch the last launched item.
 
+This is Claude generated. No included code is derived from another project.
+
 <img width="591" height="609" alt="image" src="https://github.com/user-attachments/assets/5e7da5e7-403f-4681-be14-f9afb909e5ac" />
